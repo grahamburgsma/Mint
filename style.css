@@ -71,7 +71,8 @@ h1 {
 .button:hover,
 .button:focus-visible {
   background: var(--button-hover);
-  transform: translateY(-1px);
+  transform: scale(1.02);
+  transition: transform 0.3s ease;
 }
 
 footer {
