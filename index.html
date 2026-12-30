@@ -9,28 +9,34 @@
   <body>
     <main>
       <h1>Mint</h1>
-      <div class="buttons">
-        <a
-          class="button"
-          href="https://github.com/grahamburgsma/mint-public/releases/latest/download/Mint_aarch64.dmg"
-        >
-          <img src="apple_logo.svg" alt="Apple" />
-          Download for Apple Silicon
-        </a>
-        <a
-          class="button"
-          href="https://github.com/grahamburgsma/mint-public/releases/latest/download/Mint_x86_64.dmg"
-        >
-          <img src="apple_logo.svg" alt="Apple" />
-          Download for Intel
-        </a>
-        <a
-          class="button"
-          href="https://github.com/grahamburgsma/mint-public/releases/latest/download/Mint_x64-setup.exe"
-        >
-          <img src="microsoft_logo.svg" alt="Windows" />
-          Download for Windows
-        </a>
+      <div class="downloads">
+        <section class="platform">
+          <h2><img src="apple_logo.svg" alt="" />Mac</h2>
+          <a
+            class="button"
+            href="https://github.com/grahamburgsma/Mint/releases/latest/download/Mint_aarch64.dmg"
+            aria-label="Download for Mac, Apple Silicon"
+          >
+            Apple Silicon
+          </a>
+          <a
+            class="button"
+            href="https://github.com/grahamburgsma/Mint/releases/latest/download/Mint_x64.dmg"
+            aria-label="Download for Mac, Intel"
+          >
+            Intel
+          </a>
+        </section>
+        <section class="platform">
+          <h2><img src="microsoft_logo.svg" alt="" />Windows</h2>
+          <a
+            class="button"
+            href="https://github.com/grahamburgsma/Mint/releases/latest/download/Mint_x64-setup.exe"
+            aria-label="Download for Windows 10 or later"
+          >
+            Windows 10 or later
+          </a>
+        </section>
       </div>
     </main>
   </body>
